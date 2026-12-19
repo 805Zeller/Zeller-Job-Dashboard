@@ -1,0 +1,103 @@
+company,lane,ats,careers_url
+Asana,B2B SaaS,Greenhouse,https://boards.greenhouse.io/asana
+Figma,B2B SaaS,Greenhouse,https://boards.greenhouse.io/figma
+StackAdapt,B2B SaaS,Greenhouse,https://job-boards.greenhouse.io/stackadapt
+ServiceTitan,B2B SaaS,Workday,https://servicetitan.wd1.myworkdayjobs.com/en-US/ServiceTitan
+Salesforce,B2B SaaS,Workday,https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site
+Braze,B2B SaaS,Greenhouse,https://boards.greenhouse.io/braze
+Cloudflare,B2B SaaS,Greenhouse,https://job-boards.greenhouse.io/cloudflare
+Icertis,B2B SaaS,Oracle,https://www.icertis.com/company/careers/
+Augury,B2B SaaS,Custom,https://www.augury.com/careers
+OnBoard,B2B SaaS,Greenhouse,https://job-boards.greenhouse.io/onboardmeetings
+Freenome,B2B SaaS,Greenhouse,https://job-boards.greenhouse.io/freenome
+Insperity,B2B SaaS,Workday,https://careers.insperity.com
+Notion,B2B SaaS,Custom,https://www.notion.com/careers
+Linear,B2B SaaS,Ashby,https://jobs.ashbyhq.com/linear
+Miro,B2B SaaS,Custom,https://miro.com/careers/
+Gong,B2B SaaS,Custom,https://www.gong.io/careers/
+Outreach,B2B SaaS,Custom,https://www.outreach.io/careers
+Intercom,B2B SaaS,Greenhouse,https://boards.greenhouse.io/intercom
+Freshworks,B2B SaaS,SmartRecruiters,https://www.freshworks.com/company/careers/
+Amplitude,B2B SaaS,Custom,https://amplitude.com/careers
+Mixpanel,B2B SaaS,Greenhouse,https://boards.greenhouse.io/mixpanel
+Contentful,B2B SaaS,Greenhouse,https://boards.greenhouse.io/contentful
+Framer,B2B SaaS,Custom,https://www.framer.com/careers
+Retool,B2B SaaS,Custom,https://retool.com/careers
+Monday.com,B2B SaaS,Custom,https://monday.com/careers
+ClickUp,B2B SaaS,Custom,https://clickup.com/careers
+Smartsheet,B2B SaaS,Greenhouse,https://boards.greenhouse.io/smartsheet
+OpenAI,AI,Ashby,https://jobs.ashbyhq.com/openai
+Anthropic,AI,Greenhouse,https://boards.greenhouse.io/anthropic
+Phantom,AI,Ashby,https://jobs.ashbyhq.com/phantom
+Pencil,AI,Ashby,https://jobs.ashbyhq.com/pencil
+Hugging Face,AI,Workable,https://apply.workable.com/huggingface
+ElevenLabs,AI,Ashby,https://jobs.ashbyhq.com/elevenlabs
+Descript,AI,Greenhouse,https://boards.greenhouse.io/descript
+Jasper,AI,Custom,https://www.jasper.ai/careers
+Writer,AI,Custom,https://writer.com/careers
+Scale AI,AI,Custom,https://scale.com/careers
+Labelbox,AI,Greenhouse,https://boards.greenhouse.io/labelbox
+Weights & Biases,AI,Custom,https://wandb.ai/careers
+Replicate,AI,Custom,https://replicate.com/careers
+Together AI,AI,Custom,https://www.together.ai/careers
+Anyscale,AI,Custom,https://www.anyscale.com/careers
+Netflix,Media & entertainment,Custom,https://jobs.netflix.com
+Google / YouTube,Media & entertainment,Custom,https://careers.google.com
+Meta,Media & entertainment,Custom,https://www.metacareers.com/jobs/
+Reddit,Media & entertainment,Greenhouse,https://job-boards.greenhouse.io/reddit
+Tubi,Media & entertainment,Greenhouse,https://job-boards.greenhouse.io/tubitv
+Twitch,Media & entertainment,Greenhouse,https://job-boards.greenhouse.io/twitch
+Snap,Media & entertainment,Custom,https://careers.snap.com
+Airbnb,Media & entertainment,Custom,https://careers.airbnb.com
+Disney,Media & entertainment,Custom,https://jobs.disneycareers.com
+Warner Bros. Discovery,Media & entertainment,Custom,https://careers.wbd.com
+Paramount,Media & entertainment,Custom,https://careers.paramount.com
+NBCUniversal,Media & entertainment,Custom,https://www.nbcunicareers.com
+Spotify,Media & entertainment,Custom,https://www.lifeatspotify.com/jobs
+Roku,Media & entertainment,Greenhouse,https://boards.greenhouse.io/roku
+Roblox,Media & entertainment,Greenhouse,https://boards.greenhouse.io/roblox
+Electronic Arts,Media & entertainment,Custom,https://www.ea.com/careers
+Epic Games,Media & entertainment,Custom,https://www.epicgames.com/careers/jobs
+Riot Games,Media & entertainment,Custom,https://www.riotgames.com/en/work-with-us
+Live Nation,Media & entertainment,Custom,https://www.livenationentertainment.com/careers
+SeatGeek,Media & entertainment,Greenhouse,https://seatgeek.com/jobs
+Stripe,Fintech,Custom,https://stripe.com/jobs
+SoFi,Fintech,Greenhouse,https://job-boards.greenhouse.io/sofi
+Affirm,Fintech,Greenhouse,https://job-boards.greenhouse.io/affirm
+Capital One,Fintech,Custom,https://www.capitalonecareers.com
+Coinbase,Fintech,Custom,https://www.coinbase.com/careers
+Robinhood,Fintech,Greenhouse,https://boards.greenhouse.io/robinhood
+Chime,Fintech,Greenhouse,https://careers.chime.com/jobs/
+Mercury,Fintech,Ashby,https://jobs.ashbyhq.com/mercury
+Ramp,Fintech,Greenhouse,https://boards.greenhouse.io/ramp
+Plaid,Fintech,Custom,https://plaid.com/careers
+Carta,Fintech,Greenhouse,https://boards.greenhouse.io/carta
+Deel,Fintech,Custom,https://www.deel.com/careers
+Wise,Fintech,Greenhouse,https://boards.greenhouse.io/wise
+Klarna,Fintech,Custom,https://www.klarna.com/careers/
+Shopify,Fintech,Custom,https://www.shopify.com/careers
+Attentive,Fintech,Greenhouse,https://boards.greenhouse.io/attentive
+Klaviyo,Fintech,Greenhouse,https://boards.greenhouse.io/klaviyo
+Later,Creator economy,Greenhouse,https://job-boards.greenhouse.io/later
+Hootsuite,Creator economy,Greenhouse,https://boards.greenhouse.io/hootsuite
+Sprout Social,Creator economy,Greenhouse,https://boards.greenhouse.io/sproutsocial
+Buffer,Creator economy,Custom,https://buffer.com/journey
+CreatorIQ,Creator economy,Custom,https://www.creatoriq.com/careers
+Grin,Creator economy,Greenhouse,https://boards.greenhouse.io/grin
+Kajabi,Creator economy,Custom,https://www.kajabi.com/careers
+Patreon,Creator economy,Custom,https://www.patreon.com/careers
+Substack,Creator economy,Ashby,https://jobs.ashbyhq.com/substack
+Beehiiv,Creator economy,BambooHR,https://beehiiv.bamboohr.com/careers
+Linktree,Creator economy,Custom,https://linktr.ee/careers
+Jellysmack,Creator economy,Custom,https://www.jellysmack.com/careers
+Spotter,Creator economy,Greenhouse,https://boards.greenhouse.io/spotter
+DoorDash,Adjacent / other,Greenhouse,https://job-boards.greenhouse.io/doordashusa
+Uber,Adjacent / other,Custom,https://www.uber.com/us/en/careers/
+Chewy,Adjacent / other,Custom,https://www.chewy.com/careers
+Zillow,Adjacent / other,Custom,https://www.zillow.com/careers/
+Dropbox,Adjacent / other,Custom,https://www.dropbox.jobs/
+Pinterest,Adjacent / other,Custom,https://www.pinterestcareers.com/
+Discord,Adjacent / other,Custom,https://discord.com/jobs
+Microsoft,Adjacent / other,Custom,https://careers.microsoft.com
+1Password,Adjacent / other,Ashby,https://jobs.ashbyhq.com/1password
+Fingerprint,Adjacent / other,Greenhouse,https://job-boards.greenhouse.io/fingerprint

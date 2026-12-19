@@ -1,0 +1,100 @@
+# Copy to config/profile.yaml (gitignored) and replace every placeholder.
+# This file drives docs/sourcing-rules.md and the schedule templates.
+
+person:
+  display_name: "YOUR NAME"
+  # Do NOT put email/phone/address here if you might share this file.
+  # Your resume (with contact details) lives only inside Resume Tailor.
+  home_metro: "YOUR METRO AREA"          # e.g. "Greater Example City area"
+  timezone: "America/Los_Angeles"        # IANA timezone for all schedules
+
+background:
+  # One or two lines Muse uses to judge fit. Keep it about remit, not titles.
+  summary: >
+    Senior marketing operations / program management: campaign and creative
+    operations, intake and workflow design, vendor management, budgets,
+    operating rhythms, AI/automation initiatives.
+  core_lanes:
+    - Marketing Operations
+    - Program Management
+    - Creative Operations
+    - GTM Operations
+    - Campaign Operations
+    - AI Operations
+  title_keywords:            # title net for sweeps/alerts (see data/job-alert-definitions.md)
+    - Marketing Operations
+    - Program Manager
+    - GTM Operations
+    - Creative Operations
+    - Chief of Staff
+    - Business Operations
+    - Marketing Technology
+    - AI Operations
+    - Demand Operations
+    - Campaign Operations
+  # Lanes whose core remit is NOT your work, even when the title matches.
+  # Tune these from your own applied-vs-passed history.
+  pass_lanes:
+    - Revenue Operations / sales-ops-weighted (forecast, pipeline hygiene, CRM discipline)
+    - Growth / general business-operations strategy
+    - GTM readiness / field operations / sales enablement
+    - Marketing-technology systems engineering (deep technical builds)
+    - Sales-side strategy (pipeline/forecast analysis for a sales leader)
+  hard_gaps:                 # required (not "preferred") items you lack
+    - "EXAMPLE: hands-on Marketo/Salesforce administration depth"
+    - "EXAMPLE: SQL / named platform depth"
+    - "EXAMPLE: a regulated domain you have not worked in"
+
+pay:
+  currency: USD
+  base_floor: 160000         # no base under this is surfaced, with exceptions below
+  exceptions:
+    fully_remote_below_floor_ok: true
+    sizable_equity_or_bonus_below_floor_ok: true
+  range_counts_if_extends_well_above_floor: true
+  unposted_pay: estimate_from_similar_local_roles_and_label_estimate
+
+location:
+  remote_us_ok: true
+  hybrid_or_onsite_only_in_home_metro: true
+  # Exception standard for breaking the location or age rule:
+  exception_fit_standard: >
+    95%+ fit: the core remit maps near-verbatim to your demonstrated work and
+    the gap contains no hard requirement you lack. A "preferred, not
+    required" item does not break the standard.
+
+freshness:
+  max_posting_age_days: 21   # employer posting date governs; mirrors don't count
+  alert_window_days: 7       # saved-search alerts use a tighter window
+
+sourcing:
+  recurring_fit_tiers: [excellent, good]   # tangential is out of recurring sweeps
+  manual_fit_tiers: [excellent, good, tangential]
+  present_only_verified_live_on_employer_board: true
+  employer_apply_link_required_where_available: true
+  never_auto_apply: true
+  never_contact_employers: true
+
+schedules:
+  courier:
+    cadence: daily
+    time: "12:15"            # local time; keep inside your tailoring window
+    tailoring_window: ["09:00", "17:00"]
+  watchlist_check:
+    cadence: every_72h
+    time: "08:10"
+    rotation: thirds         # each run checks the next third of the list
+  ats_sweep:
+    cadence: weekly
+    days: [Mon, Thu, Sun]
+    time: "09:05"
+  job_board_sweep:
+    cadence: weekly
+    days: [Mon, Thu, Sun]
+    time: "10:00"
+    sites: [monster.com, ziprecruiter.com, careerbuilder.com]
+
+optional:
+  google_sheet_mirror: false       # see docs/google-sheet-sync.md
+  tailored_means_applied_on_sheet_only: false
+  gmail_confirmation_checks: true  # catch confirmations/rejections before tailoring

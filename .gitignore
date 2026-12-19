@@ -1,0 +1,41 @@
+# ---- Personal data: never commit ----
+config/profile.yaml
+config/*.local.*
+*.local.yaml
+*.local.json
+
+# Resumes and tailored versions (documents, not docs about them)
+*.docx
+*.pdf
+tailored/
+resumes/
+my-resume*
+
+# Job-search state: catalogs, seen lists, logs, reports
+data/catalog.json
+data/seen*.json
+data/*-log.md
+data/*-report*.json
+*-sweep-report*.json
+*-check-log.md
+watchlist-rotation.json
+applications*.json
+sheet-snapshot*.json
+
+# Secrets and credentials
+.env
+.env.*
+*.env
+credentials*
+*secret*
+*.pem
+*.key
+id_rsa*
+token*.json
+
+# Python / tooling
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+.DS_Store
